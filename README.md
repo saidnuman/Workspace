@@ -8,7 +8,7 @@ Deneme amaçlı geliştirdiğim mini projeleri, prototipleri, araçları ve öğ
 
 ```text
 workspace/
-├── proje-adi-1/
-├── proje-adi-2/
-├── proje-adi-3/
+├── BatchFileRenamer/
+├── Mushoku App/
+├── yesil-vadi/
 └── README.md
