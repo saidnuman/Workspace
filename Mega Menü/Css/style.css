@@ -1,0 +1,172 @@
+/* ==========================================================================
+   YENİ HEADER (W CONCEPT TARZI) CSS KODLARI
+   ========================================================================== */
+
+.w-header {
+  background-color: #fff;
+  border-bottom: 1px solid #eaeaea;
+  position: sticky;
+  top: 0;
+  z-index: 2000; 
+  display: flex;
+  flex-direction: column; /* İki satırlı yapı (Üst logo, alt menü) */
+}
+
+/* --- ÜST KISIM (LOGO) --- */
+.header-top {
+  padding: 20px 40px;
+  border-bottom: 1px solid #f0f0f0; /* Logo ile alt menüyü hafifçe ayırır */
+  display: flex;
+  justify-content: flex-start; /* Logoyu sola yaslar */
+}
+
+.logo img {
+  height: 35px; /* Eski boyutuna geri döndü */
+  display: block;
+}
+
+/* --- ALT KISIM (KATEGORİLER VE KATALOG) --- */
+.header-bottom {
+  display: flex;
+  align-items: center;
+  padding: 12px 40px;
+  position: relative; /* Açılır menü için referans */
+}
+
+/* Katalog Butonu */
+.katalog-wrapper {
+  margin-right: 25px;
+}
+
+.katalog-btn {
+  background: none;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 6px 14px;
+  font-size: 20px;
+  cursor: pointer;
+  background-color: #fff;
+  transition: background 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.katalog-btn:hover {
+  background-color: #f5f5f5;
+}
+
+/* Yatay Kategoriler */
+.main-horizontal-nav {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto; 
+  white-space: nowrap;
+  -ms-overflow-style: none;  
+  scrollbar-width: none; 
+}
+.main-horizontal-nav::-webkit-scrollbar { display: none; }
+
+.main-horizontal-nav a {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111;
+  letter-spacing: 0.5px;
+}
+.main-horizontal-nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* --- MEGA MENÜ (AÇILIR KATALOG) --- */
+.mega-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: #fff;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  display: flex;
+  border-top: 1px solid #eaeaea;
+  
+  /* Varsayılan olarak gizli */
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.2s ease-in-out;
+  z-index: 2001;
+}
+
+/* Katalog butonunun üzerine gelince menüyü göster */
+.katalog-wrapper:hover .mega-menu,
+.mega-menu:hover {
+  opacity: 1;
+  visibility: visible;
+}
+
+.mega-sidebar {
+  width: 220px;
+  border-right: 1px solid #eaeaea;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+}
+
+.mega-tab {
+  background: none;
+  border: none;
+  text-align: left;
+  padding: 15px 40px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #555;
+  transition: color 0.2s;
+  position: relative;
+}
+
+.mega-tab.active, .mega-tab:hover {
+  color: #111;
+}
+.mega-tab.active::after {
+  content: "▶";
+  position: absolute;
+  right: 20px;
+  font-size: 10px;
+}
+
+.mega-content-area {
+  flex-grow: 1;
+  padding: 30px 50px;
+  background-color: #fcfbf9; 
+}
+
+/* Sağ taraftaki panelleri varsayılan olarak gizle */
+.mega-content-panel {
+  display: none; 
+  gap: 80px;
+}
+/* Sadece .active sınıfı olan paneli göster */
+.mega-content-panel.active {
+  display: flex;
+}
+
+.mega-column h4 {
+  font-size: 14px;
+  margin-bottom: 18px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.mega-column a {
+  display: block;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 12px;
+  transition: color 0.2s;
+}
+
+.mega-column a:hover {
+  color: #111;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

@@ -1,0 +1,623 @@
+/* ==========================================================================
+   SKIMS ANA TASARIM CSS KODLARI
+   ========================================================================== */
+
+/* GENEL AYARLAR (Skims'in minimalist tarzı) */
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+body { background-color: #fcfbf9; color: #111; overflow-x: hidden; }
+a { text-decoration: none; color: inherit; }
+
+/* EN ÜST DUYURU BARI */
+.top-bar { background-color: #eaddd3; text-align: center; padding: 10px; font-size: 12px; font-weight: bold; letter-spacing: 1px; }
+
+/* ==========================================================================
+   YENİ HEADER (W CONCEPT TARZI) CSS KODLARI
+   ========================================================================== */
+
+.w-header {
+  background-color: #fff;
+  border-bottom: 1px solid #eaeaea;
+  position: sticky;
+  top: 0;
+  z-index: 2000; 
+  display: flex;
+  flex-direction: column; /* İki satırlı yapı (Üst logo, alt menü) */
+}
+
+/* --- ÜST KISIM (LOGO) Ayarları --- */
+.header-top {
+  /* padding değerlerini sırasıyla (Üst Sağ Alt Sol) olarak veriyoruz. 
+     Alt boşluğu 0px yaparak aradaki mesafeyi kapattık. */
+  padding: 20px 40px 0px 25px; 
+  
+  /* border-bottom: 1px solid #f0f0f0; satırını SİLDİK (O ince çizgiyi bu yapıyordu) */
+  display: flex;
+  justify-content: flex-start; 
+}
+
+.logo img {
+  height: 35px; /* Eski boyutuna geri döndü */
+  display: block;
+}
+
+/* --- ALT KISIM (KATEGORİLER VE KATALOG) --- */
+.header-bottom {
+  display: flex;
+  align-items: center;
+  
+  /* Üst boşluğu 2px'e düşürdük ki logo ile iyice yakınlaşsın, 
+     alt boşluk 8px olarak kaldı. */
+  padding: 20px 40px 16px 25px;  /* Üst Sağ Alt Sol seklınde */
+  /*padding: 10px 40px;, sistem bunu "Üst/Alt: 10px, Sağ/Sol: 40px" olarak okur */
+  position: relative; 
+}
+
+/* Katalog Butonu */
+.katalog-wrapper {
+  margin-right: 25px;
+}
+
+/* Katalog Butonu */
+.katalog-btn {
+  background: none;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  
+  /* ESKİ padding satırını SİLDİK. Yerine sabit boyut veriyoruz: */
+  width: 40px;  
+  height: 36px; 
+  padding: 0;   
+  
+  cursor: pointer;
+  background-color: #fff;
+  transition: background 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* SVG'nin kendi içindeki gizli yazı boşluğunu (baseline) tamamen kaldırır */
+.katalog-btn svg {
+  display: block;
+}
+
+/* Yatay Kategoriler */
+.main-horizontal-nav {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto; 
+  white-space: nowrap;
+  -ms-overflow-style: none;  
+  scrollbar-width: none; 
+}
+.main-horizontal-nav::-webkit-scrollbar { display: none; }
+
+.main-horizontal-nav a {
+  font-size: 14px;
+  font-weight: bold;
+  font-weight: 600;
+  color: #111;
+  letter-spacing: 0.5px;
+}
+.main-horizontal-nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* --- MEGA MENÜ (AÇILIR KATALOG) --- */
+.mega-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: #fff;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  display: flex;
+  border-top: 1px solid #eaeaea;
+  
+  /* Varsayılan olarak gizli */
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.2s ease-in-out;
+  z-index: 2001;
+}
+
+/* Katalog butonunun üzerine gelince menüyü göster */
+.katalog-wrapper:hover .mega-menu,
+.mega-menu:hover {
+  opacity: 1;
+  visibility: visible;
+}
+
+.mega-sidebar {
+  width: 220px;
+  border-right: 1px solid #eaeaea;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+}
+
+.mega-tab {
+  background: none;
+  border: none;
+  text-align: left;
+  padding: 15px 40px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #555;
+  transition: color 0.2s;
+  position: relative;
+}
+
+.mega-tab.active, .mega-tab:hover {
+  color: #111;
+}
+.mega-tab.active::after {
+  content: "▶";
+  position: absolute;
+  right: 20px;
+  font-size: 10px;
+}
+
+.mega-content-area {
+  flex-grow: 1;
+  padding: 30px 50px;
+  background-color: #fcfbf9; 
+}
+
+/* Sağ taraftaki panelleri varsayılan olarak gizle */
+.mega-content-panel {
+  display: none; 
+  gap: 80px;
+}
+/* Sadece .active sınıfı olan paneli göster */
+.mega-content-panel.active {
+  display: flex;
+}
+
+.mega-column h4 {
+  font-size: 14px;
+  margin-bottom: 18px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.mega-column a {
+  display: block;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 12px;
+  transition: color 0.2s;
+}
+
+.mega-column a:hover {
+  color: #111;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+
+/* KAYAN GÖRSELLER (Carousel / Slider Sistemi) */
+.carousel-container { position: relative; width: 100%; height: 80vh; overflow: hidden; background-color: #ddd; }
+.carousel-slide { display: flex; transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1); height: 100%; width: 100%; }
+.slide { min-width: 100%; position: relative; }
+.slide video { width: 100%; height: 100%; object-fit: cover; }
+
+/* VİDEONUN ÜZERİNE YARI ŞEFFAF FİLTRE (Tüm videoyu kaplayan hafif karartma) */
+.slide::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(51, 48, 10, 0.25); /* 0.35(şeffaflık) değerini artırarak daha koyu yapabilirsin, renk ayarıdan burada */
+  pointer-events: none;
+}
+
+/* YAZILARI SOL ALTA HİZALAMA */
+.slide-content {
+  position: absolute;
+  bottom: 50px;
+  left: 40px;
+  text-align: left;
+  color: #fff;
+  z-index: 20;
+  max-width: 600px;
+}
+
+.slide-content h2 { 
+  font-size: 32px; 
+  margin-bottom: 10px; 
+  text-transform: uppercase; 
+  letter-spacing: 1px; 
+  font-weight: bold; 
+}
+
+.slide-content p { 
+  font-size: 16px; 
+  margin-bottom: 20px; 
+  font-weight: 400; 
+}
+
+/* SKIMS TARZI BUTON (Kutu yerine sadece altı çizili minimalist yazı) */
+.shop-btn {
+  display: inline-block;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-transform: capitalize;
+  font-size: 14px;
+}
+.shop-btn:hover { color: #ccc; }
+
+
+/* İLERLEME ÇUBUĞU VE NOKTALAR (Bottom Indicators) */
+.carousel-indicators {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 12px;
+  z-index: 20;
+}
+
+/* Pasif olan yuvarlak noktalar */
+.indicator {
+  width: 6px;
+  height: 6px;
+  background-color: rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+/* Aktif olan uzamış çubuk */
+.indicator.active {
+  width: 40px;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Video oynadıkça dolacak bembeyaz iç çubuk */
+.indicator .progress {
+  position: absolute;
+  top: 0; left: 0; height: 100%;
+  background-color: #fff;
+  width: 0%; /* JavaScript burayı yönetecek */
+}
+
+/* FOTOĞRAF ŞABLONLARI / ÜRÜN GRİD SİSTEMİ (TEMİZLENMİŞ HALİ) */
+.section-title { text-align: center; font-size: 28px; margin: 70px 0 40px; text-transform: uppercase; letter-spacing: 2px; }
+
+/* ORTAK GRİD YAPISI (Tüm kolajlar için geçerli temel ayarlar) */
+.photo-grid { 
+  display: grid; 
+  gap: 22px; /* Yan yana duran fotoğrafların aralığı (25px) */
+  padding: 20px 0 0 0; /* Üstten 25px, Alttan 0 boşluk */
+  width: 100%; 
+}
+
+.grid-item { 
+  position: relative; 
+  cursor: pointer; 
+  display: flex; 
+  flex-direction: column; 
+  --overlay-color: rgba(0, 0, 0, 0.1); 
+}
+
+.grid-item img { 
+  width: 100%; 
+  object-fit: cover; 
+  display: block;
+}
+
+/* 1. KISIM: 4'LÜ KOLAJ ÖZEL AYARLARI */
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
+.grid-4 .grid-item img, 
+.grid-4 .grid-item::before { aspect-ratio: 3 / 4; }
+
+/* 2. KISIM: 2'Lİ KOLAJ ÖZEL AYARLARI */
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-2 .grid-item img, 
+.grid-2 .grid-item::before { aspect-ratio: 4 / 3; }
+
+/* 3. KISIM: 1'Lİ KOLAJ (TEK GÖRSEL / BANNER) ÖZEL AYARLARI */
+.grid-1 { grid-template-columns: 1fr; }
+/* 16/9 tüm ekranı devasa kaplar, 21/9 ise tam bir şerit afiş (banner) görünümü verir */
+.grid-1 .grid-item img, 
+.grid-1 .grid-item::before { aspect-ratio: 21 / 9; } 
+
+
+/* FOTOĞRAFLARIN ÜZERİNDEKİ FİLTRE */
+.grid-item::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; width: 100%; 
+  background: var(--overlay-color);
+  pointer-events: none;
+  transition: background 0.3s ease;
+}
+
+.grid-item:hover::before {
+  background: rgba(0, 0, 0, 0); 
+}
+
+/* YAZI BÖLÜMÜ (4'lü Kolaj Altındaki Yazılar) */
+.grid-item-info { 
+  /* padding sırası: ÜST SAĞ ALT SOL */
+  padding: 15px 0 15px 15px; /* Sondaki 15px yazının SOL başındaki boşluktur, artırarak daha içeri alabilirsin */
+  text-align: left; 
+}
+
+/* Başlık Ayarları (Soft Lounge Sleep Set vb.) */
+.skims-category-title {
+  font-size: 1.25rem; /* Yazının boyutu */
+  font-weight: 800; /* Kalınlık (400 normal, 700 kalın, 900 ekstra kalın) */
+  font-family: 'Oswald', sans-serif; /* Yazı stili/fontu (İstersen 'Arial' vb. yapabilirsin) */
+  font-style: normal; /* İtalik yapmak istersen 'italic' yazabilirsin */
+  text-transform: uppercase !important; /* Tüm harfleri BÜYÜK yapar. Normal kalsın dersen bu satırı silebilirsin */
+  /* !important kodu zorla uygula demek*/
+  letter-spacing: 0.025em; /* Harfler arasındaki genişlik */
+  margin-bottom: 0; /* Alt satırla (fiyatla) arasındaki boşluk */
+  color: #2d2a26; /* Yazı rengi (Siyah) */  
+}
+
+/* Eğer fiyatları (p etiketini) da değiştirmek istersen ayarları burada: */
+.grid-item-info p { 
+  font-size: 13px; /* Fiyat boyutu */
+  color: #777; /* Fiyat rengi (Gri) */
+  font-weight: 500;
+}
+
+/* GÖRSELLERİN ÜSTÜNE GELEN YAZILAR (1'li ve 2'li Kolajlar İçin) */
+.overlay-info {
+  position: absolute;
+  bottom: 40px;
+  left: 40px;
+  color: #fff; /* Yazılar beyaz */
+  z-index: 10;
+  text-align: left;
+  max-width: 80%; /* Yazıların çok sağa kayıp taşmasını engeller */
+}
+
+/* Başlık Ayarları */
+.overlay-info h2 {
+  font-size: 26px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Açıklama Yazısı Ayarları */
+.overlay-info p {
+  font-size: 16px;
+  margin-bottom: 20px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+/* 1'li Büyük Afiş (Banner) İçin Başlığı Biraz Daha Büyütelim */
+.grid-1 .overlay-info h2 {
+  font-size: 34px;
+}
+.grid-1 .overlay-info p {
+  font-size: 18px;
+}
+
+/* MOBİL UYUMLULUK */
+@media(max-width: 900px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .grid-2 { grid-template-columns: repeat(1, 1fr); } 
+  .photo-grid { gap: 15px; padding: 15px 0; }
+  .nav-links { display: none; }
+}
+
+
+/* ==========================================================================
+   3'LÜ CALVIN KLEIN TARZI KOLAJ CSS KODLARI (.grid-3)
+   ========================================================================== */
+
+/* 3 sütunlu yapı ve aradaki boşluğu SIFIRLAMA */
+.grid-3 { 
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 0; /* Ana photo-grid'den gelen 30px boşluğu burada sıfırlıyoruz */
+}
+
+/* Dik dikdörtgen görseller için oran (Görsellerin hepsi aynı boyutta dursun diye) */
+.grid-3 .grid-item img { 
+    aspect-ratio: 4 / 5; 
+}
+
+/* Metinlerin okunurluğunu artıran alt degrade (gradient) gölge */
+.gradient-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 60%; /* Sadece alt kısmı gölgelendirir */
+    background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0) 100%);
+    pointer-events: none;
+    z-index: 5;
+}
+
+/* Calvin Klein tarzına özel yazı düzenlemeleri */
+.ck-style {
+    bottom: 30px; 
+    left: 30px;
+    z-index: 10;
+}
+
+/* SKIMS'in büyük harf zorunluluğunu eziyoruz (text-transform: none) */
+.ck-style h2 {
+    font-size: 28px;
+    text-transform: none; 
+    letter-spacing: -0.5px; /* CK fontları biraz daha bitişiktir */
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.ck-style p {
+    font-size: 15px;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+
+/* ==========================================================================
+   EKLENEN KAYAN GÖRSEL (SLIDER) <!-- 3.kISIM 2.Foto Kollaj-->
+   ========================================================================== */
+
+/* Kapsayıcının maksimum genişlik sınırını kaldırıp tüm ekrana yayıyoruz */
+.kg-ana-cerceve {
+    position: relative;
+    width: 100%; 
+    margin: 50px 0; /* Ana siteye uyum sağlaması için üstten alttan boşluk ekledik */
+}
+
+/* Kartların arasındaki boşluğu 16px yapıyoruz ve sağ/sol kenarlara da 16px boşluk ekliyoruz */
+.kg-urun-seridi {
+    display: flex;
+    gap: 16px; 
+    padding: 0 16px; 
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    
+    /* --- EKLENEN HİZALAMA KİLİTLERİ --- */
+    scroll-snap-type: x mandatory; /* Yatayda kaydırma bittiğinde elemanı yakalamaya zorlar */
+    scroll-padding: 0 16px;        /* Yakalama esnasında kenar boşluklarını korur */
+    
+    /* Scrollbar gizleme */
+    -ms-overflow-style: none;  
+    scrollbar-width: none;  
+}
+
+.kg-urun-seridi::-webkit-scrollbar { 
+    display: none; 
+}
+
+/* Matematiksel olarak ekranda tam 6 ürün gösterme formülü */
+.kg-urun-blogu {
+    flex: 0 0 calc((100% - 80px) / 6); 
+    min-width: 160px; 
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    
+    /* --- EKLENEN HİZALAMA KİLİDİ --- */
+    scroll-snap-align: start; /* Her kartın başlangıç noktasını kilit ekseni yapar */
+}
+
+/* Resim çerçevesi (oranları korumak için) */
+.kg-gorsel-kutusu {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 4; /* Dikdörtgen portre formatı */
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+/* Resimlerin taşmasını engeller ve çerçeveye oturtur */
+.kg-gorsel-kutusu img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Marka ve kalbi aynı hizada (sağlı sollu) tutmak için */
+.kg-marka-satiri {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px; 
+}
+
+.kg-marka-metni {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 0; 
+}
+
+/* Kalp Butonunun Temel Tasarımı */
+.kg-fav-butonu {
+    background: none;
+    border: none;
+    font-size: 1.8rem; /* BURAYI BÜYÜTTÜK (Eskisi 1.4rem idi) */
+    color: #ccc; 
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Renk değişimi ve hafif bir "pop" (yaylanma) efekti animasyonu */
+    transition: color 0.3s ease, transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275); 
+}
+
+/* Kalp butonu tıklandığında (beğenildiğinde) aktif olacak sınıf */
+.kg-fav-butonu.kg-begenildi {
+    color: #ff3b30; /* Canlı kırmızı */
+    transform: scale(1.2); /* Tıklandığında %20 büyür */
+}
+
+.kg-baslik-metni {
+    font-size: 0.8rem;
+    color: #666;
+    margin-bottom: 8px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis; 
+}
+
+.kg-fiyat-alani {
+    font-size: 1.05rem;
+    font-weight: bold;
+}
+
+.kg-indirim-yuzdesi {
+    color: #ff5e3a; 
+    margin-right: 6px;
+}
+
+.kg-net-fiyat {
+    color: #111;
+}
+
+/* Ok butonlarının yenilenmiş tasarımı */
+.kg-yon-butonu {
+    position: absolute;
+    transform: translateY(-50%); /* Kendi merkezinden hizalamak için kalıyor */
+    background: rgba(50, 50, 50, 0.95); 
+    color: white;
+    border: none;
+    width: 48px;  
+    height: 48px; 
+    border-radius: 12px; 
+    cursor: pointer;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    
+    opacity: 0.3; 
+    transition: opacity 0.3s ease; 
+}
+
+/* YENİ HOVER MANTIĞI: 
+   Fare, kapsayıcının (.kg-ana-cerceve) herhangi bir yerine geldiğinde (resimler dahil)
+   içindeki butonların şeffaflığını 1 yapar. */
+.kg-ana-cerceve:hover .kg-yon-butonu {
+    opacity: 1; 
+}
+
+.kg-sol-ok { left: 25px; }  
+.kg-sag-ok { right: 25px; }
+
+/* Mobil uyumluluk */
+@media (max-width: 992px) { .kg-urun-blogu { flex: 0 0 calc(25% - 12px); } }
+@media (max-width: 768px) { .kg-urun-blogu { flex: 0 0 calc(33.333% - 12px); } }
+@media (max-width: 480px) { .kg-urun-blogu { flex: 0 0 calc(50% - 12px); } }

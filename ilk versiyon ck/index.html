@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKIMS Ana Sayfa Tasarım İncelemesi</title>
+<link rel="stylesheet" href="Css/style.css">
+</head>
+<body>
+
+
+<!-- 0.kISIM 1.Sayfa Başlığı Bölümü-->
+<header class="w-header">
+  
+  <div class="header-top">
+    <div class="logo">
+      <img src="https://dummyimage.com/150x40/000/fff&text=LOGO" alt="Site Logosu">
+    </div>
+  </div>
+
+  <div class="header-bottom">
+    
+    <div class="katalog-wrapper">
+      <!-- katalog buton tasarımı -->
+      <button class="katalog-btn">
+        <svg width="18" height="14" viewBox="0 0 16 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M1 1H15 M1 6H15 M1 11H15" stroke="#111" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+      </button>
+      
+      <div class="mega-menu">
+        
+        <div class="mega-sidebar">
+          <button class="mega-tab active" data-target="tab-disi">DİŞİ</button>
+          <button class="mega-tab" data-target="tab-erkek">ERKEK</button>
+          <button class="mega-tab" data-target="tab-spor">SPOR/AKTİF</button>
+          <button class="mega-tab" data-target="tab-guzellik">GÜZELLİK</button>
+        </div>
+
+        <div class="mega-content-area">
+          
+          <div class="mega-content-panel active" id="tab-disi">
+            <div class="mega-column">
+              <h4>KIYAFETLER</h4>
+              <a href="dis-giyim.html">Dış Giyim</a>
+              <a href="tek-parca.html">Tek Parça</a>
+              <a href="bluz.html">Bluz</a>
+            </div>
+            <div class="mega-column">
+              <h4>ÇANTA</h4>
+              <a href="omuz-cantasi.html">Omuz Çantası</a>
+              <a href="bez-canta.html">Eko/Kanvas Çanta</a>
+              <a href="capraz-canta.html">Çapraz Askılı Çanta</a>
+            </div>
+            <div class="mega-column">
+              <h4>AYAKKABI</h4>
+              <a href="spor-ayakkabi.html">Spor Ayakkabı</a>
+              <a href="mokasen.html">Mokasen Ayakkabılar</a>
+              <a href="duz-ayakkabi.html">Düz Ayakkabılar</a>
+            </div>
+          </div>
+
+          <div class="mega-content-panel" id="tab-erkek">
+            <div class="mega-column">
+              <h4>KIYAFETLER</h4>
+              <a href="ceket.html">Ceket & Mont</a>
+              <a href="tisort.html">Tişört</a>
+              <a href="pantolon.html">Pantolon</a>
+            </div>
+            <div class="mega-column">
+              <h4>AKSESUARLAR</h4>
+              <a href="saat.html">Saat</a>
+              <a href="gozluk.html">Güneş Gözlüğü</a>
+              <a href="cuzdan.html">Cüzdan</a>
+            </div>
+          </div>
+
+          <div class="mega-content-panel" id="tab-spor">
+            <div class="mega-column">
+              <h4>AKTİF GİYİM</h4>
+              <a href="tayt.html">Spor Tayt</a>
+              <a href="sutyen.html">Spor Sütyeni</a>
+              <a href="esofman.html">Eşofman Altı</a>
+            </div>
+          </div>
+        </div> 
+      </div> 
+    </div> 
+    <nav class="main-horizontal-nav">
+      <a href="seyahat.html">SEYAHAT İÇİN GEREKLİ MALZEMELER</a>
+      <a href="en_iyi.html">EN İYİ</a>
+      <a href="bekar.html">BEKAR</a>
+      <a href="satis.html">SATIŞ</a>
+      <a href="vucut.html">VÜCUT</a>
+      <a href="telkin.html">TELKİN</a>
+      <a href="bulmak.html">BULMAK</a>
+    </nav>
+
+  </div> 
+</header>
+
+
+<!-- 1.kISIM 1.Video Kollaj-->
+<section class="carousel-container">
+  
+  <div class="carousel-slide" id="carouselSlide">
+    
+    <div class="slide">
+      <video class="carousel-video" autoplay muted playsinline>
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+      </video>
+      <div class="slide-content">
+        <h2>NEW ESSENTIALS</h2>
+        <p>Hareketli detaylar, yeni sezonun favorileri.</p>
+        <a href="#" class="shop-btn">Shop Now</a>
+      </div>
+    </div>
+    
+    <div class="slide">
+      <video class="carousel-video" autoplay muted playsinline>
+        <source src="https://media.w3.org/2010/05/sintel/trailer.mp4" type="video/mp4">
+      </video>
+      <div class="slide-content">
+        <h2>SIGNATURE COLLECTION</h2>
+        <p>Her ana uyum sağlayan mükemmel tasarımlar.</p>
+        <a href="#" class="shop-btn">Shop Now</a>
+      </div>
+    </div>
+    
+  </div>
+  
+</section>
+
+
+<!-- 2.kISIM 1.Foto Kollaj-->
+<section class="photo-grid grid-4">
+    <div class="grid-item">
+    <img src="https://picsum.photos/id/106/400/550" alt="Ürün Fotoğrafı">
+    <div class="grid-item-info">
+      <h4>Soft Lounge Sleep Set</h4>
+      </div>
+  </div>
+  <div class="grid-item">
+    <img src="https://picsum.photos/id/206/400/550" alt="Ürün Fotoğrafı">
+    <div class="grid-item-info">
+      <h4>Teardrop Push-Up Bra</h4>
+      </div>
+  </div>
+  <div class="grid-item">
+    <img src="https://picsum.photos/id/306/400/550" alt="Ürün Fotoğrafı">
+    <div class="grid-item-info">
+      <h4>Cotton Jersey T-Shirt</h4>
+      </div>
+  </div>
+  <div class="grid-item">
+    <img src="https://picsum.photos/id/406/400/550" alt="Ürün Fotoğrafı">
+    <div class="grid-item-info">
+      <h4>Fits Everybody Thong</h4>
+      </div>
+  </div>
+</section>
+
+
+<!-- 3.kISIM 2.Foto Kollaj-->
+<div class="kg-ana-cerceve">
+    <button class="kg-yon-butonu kg-sol-ok">&#10094;</button>        
+    <div class="kg-urun-seridi" id="kg-urun-seridi-id">
+  
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1434389670869-c45f430c5e7b?w=400&q=80" alt="1">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">W.Only</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Sartu Tote Bag_3 colors</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">38%</span><span class="kg-net-fiyat">145,376</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&q=80" alt="2">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">W.Only</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Natti Half Sleeve Top</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">60%</span><span class="kg-net-fiyat">31,284</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1550639524-a6f58345a278?w=400&q=80" alt="3">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Lazy Baby</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Loose Fit Classic Check Shirt</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">12%</span><span class="kg-net-fiyat">95,920</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1551163943-3f6a855d1153?w=400&q=80" alt="4">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Langer</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Iconic 1 Ombre Check Shirt</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">51%</span><span class="kg-net-fiyat">77,420</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?w=400&q=80" alt="5">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">W.Only</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Sparkle Bustier Sleeveless Top</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">36%</span><span class="kg-net-fiyat">77,073</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=400&q=80" alt="6">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">W.Only</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Daisy Jaquard Mini Dress</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">36%</span><span class="kg-net-fiyat">109,924</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=400&q=80" alt="7">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Studio V</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Linen Summer Blazer</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">20%</span><span class="kg-net-fiyat">89,000</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&q=80" alt="8">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Monochrome</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Knit Vest Cream</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">15%</span><span class="kg-net-fiyat">45,500</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=400&q=80" alt="9">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Urban Light</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Casual Denim Jacket</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">40%</span><span class="kg-net-fiyat">120,000</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=400&q=80" alt="10">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Classic Co.</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Oversized Trench Coat</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">25%</span><span class="kg-net-fiyat">198,000</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1505022610485-0249ba5b3675?w=400&q=80" alt="11">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Minimalist</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Pleated Midi Skirt</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">30%</span><span class="kg-net-fiyat">64,000</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=400&q=80" alt="12">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Daily Knit</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Soft Wool Cardigan</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">10%</span><span class="kg-net-fiyat">88,200</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400&q=80" alt="13">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Aesthetic</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Floral Print Dress</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">45%</span><span class="kg-net-fiyat">115,000</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&q=80" alt="14">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Street Vibe</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Cargo Pants Khaki</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">18%</span><span class="kg-net-fiyat">73,900</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?w=400&q=80" alt="15">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">W.Only</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Ribbed Long Sleeve Top</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">50%</span><span class="kg-net-fiyat">29,000</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1479064555552-3ef4979f8908?w=400&q=80" alt="16">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Modernist</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Tailored Trousers Black</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">22%</span><span class="kg-net-fiyat">92,000</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=400&q=80" alt="17">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">W.Only</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Basic Cotton T-Shirt</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">5%</span><span class="kg-net-fiyat">19,500</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1564564321837-a57b7070ac4f?w=400&q=80" alt="18">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Chic Line</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Satin V-Neck Blouse</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">35%</span><span class="kg-net-fiyat">83,000</span></div>
+        </div>
+    </div>
+
+    <button class="kg-yon-butonu kg-sag-ok">&#10095;</button>
+</div>
+
+
+<!-- 4.kISIM 3.Foto Kollaj-->
+<section class="photo-grid grid-3">
+  
+  <div class="grid-item">
+    <img src="https://picsum.photos/id/1012/800/1000" alt="Model 1">
+    <div class="gradient-overlay"></div>
+    <div class="overlay-info ck-style">
+      <h2>Raphinha ve İç Giyim</h2>
+      <p>Yeni sezonda cesur performansı deneyimleyin.</p>
+      <a href="#" class="shop-btn">Keşfet</a>
+    </div>
+  </div>
+
+  <div class="grid-item">
+    <img src="https://picsum.photos/id/1025/800/1000" alt="Model 2">
+    <div class="gradient-overlay"></div>
+    <div class="overlay-info ck-style">
+      <h2>İç Giyim</h2>
+      <p>Yeni iç giyim ürünlerimiz.</p>
+      <a href="#" class="shop-btn">Keşfet</a>
+    </div>
+  </div>
+
+  <div class="grid-item">
+    <img src="https://picsum.photos/id/1059/800/1000" alt="Model 3">
+    <div class="gradient-overlay"></div>
+    <div class="overlay-info ck-style">
+      <h2>Jung Kook ve Calvin Kl...</h2>
+      <p>Bir ikon tarafından tasarlanan ilk iş birliği koleksiyonumuz.</p>
+      <a href="#" class="shop-btn">Keşfet</a>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- 5.kISIM 4.Foto Kollaj-->
+<section class="photo-grid grid-2">
+  <div class="grid-item">
+    <img src="https://picsum.photos/id/506/800/600" alt="Büyük Ürün Fotoğrafı">
+    <div class="overlay-info">
+      <h2>BEST SELLERS</h2>
+      <p>The styles everyone loves—and you'll keep coming back to.</p>
+      <a href="#" class="shop-btn">Shop Now</a>
+    </div>
+  </div>
+  <div class="grid-item">
+    <img src="https://picsum.photos/id/606/800/600" alt="Büyük Ürün Fotoğrafı">
+    <div class="overlay-info">
+      <h2>BRAS</h2>
+      <p>Everyone is switching to SKIMS bras - you're next.</p>
+      <a href="#" class="shop-btn">Shop Now</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- 6.kISIM 5.Foto Kollaj-->
+ <section class="photo-grid grid-1">
+  <div class="grid-item">
+    <img src="https://picsum.photos/id/806/1920/800" alt="Büyük Tekli Görsel">
+    <div class="overlay-info">
+      <h2>NIKESKIMS STUDIO</h2>
+      <p>Made for the studio and beyond—shop new corset-inspired silhouettes, buttery soft Studio Stretch styles, and our latest Rift Mesh shade.</p>
+      <a href="#" class="shop-btn">Shop Now</a>
+    </div>
+  </div>
+</section>
+
+
+<script src="Js/main.js"></script>
+</body>
+</html>
