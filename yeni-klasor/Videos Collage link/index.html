@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Özel Video Carousel - Video Ön İzlemeli</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="carousel-section">
+        <div class="carousel-header">
+            <h2>오늘의 발견 (Günün Keşfi)</h2>
+            <a href="#" class="see-more">더보기 (Daha Fazla)</a>
+        </div>
+
+        <div class="carousel-wrapper">
+            <div class="carousel-track" id="track">
+                
+                <!-- Kart 1 -->
+                <div class="card">
+                    <!-- autoplay, muted ve loop ile sessiz ön izleme oynatılır -->
+                    <video src="https://www.w3schools.com/html/mov_bbb.mp4" autoplay muted loop playsinline></video>
+                    <div class="badge">• 라이브</div>
+                    <div class="card-info">
+                        <h3>노운베러</h3>
+                        <p>10/12(월)</p>
+                    </div>
+                </div>
+
+                <!-- Kart 2 -->
+                <div class="card">
+                    <video src="https://www.youtube.com/shorts/NbOXHPT3h9I" autoplay muted loop playsinline></video>
+                    <div class="badge">• 스타일링</div>
+                    <div class="play-icon"><i class="fas fa-play"></i></div>
+                    <div class="card-info">
+                        <h3>@티메이커</h3>
+                    </div>
+                </div>
+
+                <!-- Kart 3 -->
+                <div class="card">
+                    <video src="https://www.w3schools.com/html/mov_bbb.mp4" autoplay muted loop playsinline></video>
+                    <div class="badge">• 스타일링</div>
+                    <div class="play-icon"><i class="fas fa-play"></i></div>
+                    <div class="card-info">
+                        <h3>@씨씨콜렉트</h3>
+                    </div>
+                </div>
+
+                <!-- Kart 4 -->
+                <div class="card">
+                    <video src="https://www.w3schools.com/html/mov_bbb.mp4" autoplay muted loop playsinline></video>
+                    <div class="badge">• 브랜드스토리</div>
+                    <div class="play-icon"><i class="fas fa-play"></i></div>
+                    <div class="card-info">
+                        <h3>W ISSUE</h3>
+                        <p>마뗑킴</p>
+                    </div>
+                </div>
+
+                <!-- Kart 5 (Kaydırınca gelecek) -->
+                <div class="card">
+                    <video src="https://www.w3schools.com/html/mov_bbb.mp4" autoplay muted loop playsinline></video>
+                    <div class="badge">• 트렌드</div>
+                    <div class="play-icon"><i class="fas fa-play"></i></div>
+                    <div class="card-info">
+                        <h3>Yeni Sezon</h3>
+                        <p>Koleksiyon</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="carousel-controls">
+            <button id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+            <span id="pagination">1 / 5</span>
+            <button id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

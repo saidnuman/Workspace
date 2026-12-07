@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ek Sayfa 1</title>
+    <link rel="stylesheet" href="Css/ek_1.css">
+</head>
+<body>
+
+
+<!-- ==================================================================
+        BÖLÜM 0: LOGO BÖLÜMÜ (Sayfa kaydıkça yukarı kaybolacak alan)
+       ================================================================== -->
+<header class="header-top">
+  <div class="logo">
+    <img src="https://dummyimage.com/150x40/000/fff&text=LOGO" alt="Site Logosu">
+  </div>
+</header>
+
+
+<!-- ==================================================================
+        BÖLÜM 1: KATEGORİ VE KATALOG BÖLÜMÜ (Sayfanın tepesine yapışacak alan)
+       ================================================================== -->
+<nav class="header-bottom">
+  
+  <div class="katalog-wrapper">
+    <!-- katalog buton tasarımı -->
+    <button class="katalog-btn">
+      <svg width="18" height="14" viewBox="0 0 16 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M1 1H15 M1 6H15 M1 11H15" stroke="#111" stroke-width="1.7" stroke-linecap="round"/>
+      </svg>
+    </button>
+    
+    <div class="mega-menu">
+      <div class="mega-sidebar">
+        <button class="mega-tab active" data-target="tab-disi">DİŞİ</button>
+        <button class="mega-tab" data-target="tab-erkek">ERKEK</button>
+        <button class="mega-tab" data-target="tab-spor">SPOR/AKTİF</button>
+        <button class="mega-tab" data-target="tab-guzellik">GÜZELLİK</button>
+      </div>
+
+      <div class="mega-content-area">
+        <div class="mega-content-panel active" id="tab-disi">
+          <div class="mega-column">
+            <h4>KIYAFETLER</h4>
+            <a href="dis-giyim.html">Dış Giyim</a>
+            <a href="tek-parca.html">Tek Parça</a>
+            <a href="bluz.html">Bluz</a>
+          </div>
+          <div class="mega-column">
+            <h4>ÇANTA</h4>
+            <a href="omuz-cantasi.html">Omuz Çantası</a>
+            <a href="bez-canta.html">Eko/Kanvas Çanta</a>
+            <a href="capraz-canta.html">Çapraz Askılı Çanta</a>
+          </div>
+          <div class="mega-column">
+            <h4>AYAKKABI</h4>
+            <a href="spor-ayakkabi.html">Spor Ayakkabı</a>
+            <a href="mokasen.html">Mokasen Ayakkabılar</a>
+            <a href="duz-ayakkabi.html">Düz Ayakkabılar</a>
+          </div>
+        </div>
+
+        <div class="mega-content-panel" id="tab-erkek">
+          <div class="mega-column">
+            <h4>KIYAFETLER</h4>
+            <a href="ceket.html">Ceket & Mont</a>
+            <a href="tisort.html">Tişört</a>
+            <a href="pantolon.html">Pantolon</a>
+          </div>
+          <div class="mega-column">
+            <h4>AKSESUARLAR</h4>
+            <a href="saat.html">Saat</a>
+            <a href="gozluk.html">Güneş Gözlüğü</a>
+            <a href="cuzdan.html">Cüzdan</a>
+          </div>
+        </div>
+
+        <div class="mega-content-panel" id="tab-spor">
+          <div class="mega-column">
+            <h4>AKTİF GİYİM</h4>
+            <a href="tayt.html">Spor Tayt</a>
+            <a href="sutyen.html">Spor Sütyeni</a>
+            <a href="esofman.html">Eşofman Altı</a>
+          </div>
+        </div>
+      </div> 
+    </div> 
+  </div> 
+
+  <div class="main-horizontal-nav">
+    <a href="seyahat.html">SEYAHAT İÇİN GEREKLİ MALZEMELER</a>
+    <a href="en_iyi.html">EN İYİ</a>
+    <a href="bekar.html">BEKAR</a>
+    <a href="satis.html">SATIŞ</a>
+    <a href="vucut.html">VÜCUT</a>
+    <a href="telkin.html">TELKİN</a>
+    <a href="bulmak.html">BULMAK</a>
+  </div>
+
+</nav>
+
+
+<!-- ==================================================================
+        BÖLÜM A: ASİMETRİK İKİLİ FOTOĞRAF (EDİTORYAL GÖRÜNÜM)
+       ================================================================== -->    
+    <!-- Üst Başlık Bloğu -->
+    <div class="showcase-header">
+      <h2 class="showcase-title">ÖNE ÇIKAN KOLEKSİYON</h2>
+      <p class="showcase-subtitle">Sezonun en trend parçalarını keşfedin.</p>
+    </div>
+
+    <!-- Asimetrik Fotoğraf Izgarası -->
+    <div class="showcase-gallery">
+      
+      <!-- Sol Taraftaki Büyük Fotoğraf -->
+      <div class="showcase-left">
+        <!-- JS'nin bulabilmesi için id eklendi ve src boş bırakıldı -->
+        <img id="showcase-img-1" src="" alt="Öne Çıkan Koleksiyon 1">
+      </div>
+
+      <!-- Sağ Taraftaki Küçük ve Aşağıya Kaydırılmış Fotoğraf -->
+      <div class="showcase-right">
+        <!-- JS'nin bulabilmesi için id eklendi ve src boş bırakıldı -->
+        <img id="showcase-img-2" src="" alt="Öne Çıkan Koleksiyon 2">
+      </div>
+
+    </div>
+  </section>
+
+
+<!-- ==================================================================
+        BÖLÜM B-1: ANA İÇERİK BÖLÜMÜ (W Concept Stil Ürün Vitrini)
+                1. ÜRÜN
+       ================================================================== -->
+<main class="main-content">
+  
+  <section class="trend-section">
+    
+    <div class="trend-banner">
+      <div class="trend-header">
+        <h2 class="trend-title">지금 주목해야 할 브랜드</h2>
+        <div class="trend-brand-info">
+          <p class="brand-name">제이마크뉴욕</p>
+          <!-- <p class="brand-discount">~ 60%</p> -->
+        </div>
+      </div>
+      <div class="banner-image-wrapper">
+        <!-- JS tarafından doldurulacağı için src içi boş bırakıldı. Tıklama eklendi. -->
+        <img src="" alt="Banner Image" onclick="window.location.href='https://hedef-siteye-git.com';" style="cursor: pointer;">
+        <!-- https://hedef-siteye-git.com kısmını değiştir -->
+
+
+        <button class="wishlist-btn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="heart-icon">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Hatanın düzeltildiği sarmalayıcı başlangıcı -->
+    <div class="trend-grid-wrapper">
+      
+      <div class="grid-header">
+        <h3 class="grid-title">가볍게 입는 원피스</h3>
+       <!-- <p class="grid-subtitle">제이마크뉴욕 | ~60%</p> -->
+      </div>
+
+      <div class="trend-grid">
+        <!-- Ürün Kartı 1 -->
+        <div class="product-card">
+          <div class="product-image-wrapper">
+            <!-- JS tarafından doldurulacağı için src içi boş bırakıldı. Tıklama eklendi. -->
+            <img src="" alt="Product Image" onclick="window.location.href='https://hedef-siteye-git.com';" style="cursor: pointer;">
+            
+            <!-- https://hedef-siteye-git.com kısmını değiştir -->
+
+
+            <button class="wishlist-btn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="heart-icon">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <p class="product-brand">제이마크뉴욕</p>
+            <p class="product-name">Keten Karışımlı Midi Elbise</p>
+            <div class="product-price-info">
+              <span class="discount-rate">31%</span>
+              <span class="price">94,944</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Ürün Kartı 2 -->
+        <div class="product-card">
+          <div class="product-image-wrapper">
+            <!-- JS tarafından doldurulacağı için src içi boş bırakıldı. Tıklama eklendi. -->
+            <img src="" alt="Product Image" onclick="window.location.href='https://hedef-siteye-git.com';" style="cursor: pointer;">
+            
+            <!-- https://hedef-siteye-git.com kısmını değiştir -->
+
+            
+            <button class="wishlist-btn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="heart-icon">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <p class="product-brand">제이마크뉴욕</p>
+            <p class="product-name">V Yaka Desenli Mini Elbise</p>
+            <div class="product-price-info">
+              <!-- <span class="discount-rate">39%</span> -->
+              <!-- <span class="price">83,076</span> -->
+            </div>
+          </div>
+        </div>
+        
+        <!-- Ürün Kartı 3 -->
+        <div class="product-card">
+          <div class="product-image-wrapper">
+            <!-- JS tarafından doldurulacağı için src içi boş bırakıldı. Tıklama eklendi. -->
+            <img src="" alt="Product Image" onclick="window.location.href='https://hedef-siteye-git.com';" style="cursor: pointer;">
+            
+            <!-- https://hedef-siteye-git.com kısmını değiştir -->
+
+
+            <button class="wishlist-btn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="heart-icon">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <p class="product-brand">제이마크뉴욕</p>
+            <p class="product-name">Desenli Pileli Etek</p>
+            <div class="product-price-info">
+              <!-- <span class="discount-rate">31%</span> -->
+              <!-- <span class="price">94,944</span> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Hatanın düzeltildiği sarmalayıcı bitişi -->
+
+  </section>
+
+  <!-- Sayfalama (Pagination) -->
+  <div class="pagination">
+    <button class="prev-btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+    </button>
+    <span class="page-count">1 / 6</span>
+    <button class="next-btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+    </button>
+  </div>
+
+  <!-- Sağdaki Yüzen Butonlar -->
+  <div class="floating-buttons">
+    <button class="top-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
+    <button class="history-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+    </button>
+  </div>
+
+</main>
+
+
+<!-- BÖLÜM C-1 -->
+<div class="kg-ana-cerceve">
+    <button class="kg-yon-butonu kg-sol-ok">&#10094;</button>        
+    <div class="kg-urun-seridi" id="kg-urun-seridi-id">
+  
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1434389670869-c45f430c5e7b?w=400&q=80" alt="1">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">W.Only</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Sartu Tote Bag_3 colors</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">38%</span><span class="kg-net-fiyat">145,376</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&q=80" alt="2">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">W.Only</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Natti Half Sleeve Top</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">60%</span><span class="kg-net-fiyat">31,284</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1550639524-a6f58345a278?w=400&q=80" alt="3">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Lazy Baby</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Loose Fit Classic Check Shirt</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">12%</span><span class="kg-net-fiyat">95,920</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1551163943-3f6a855d1153?w=400&q=80" alt="4">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Langer</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Iconic 1 Ombre Check Shirt</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">51%</span><span class="kg-net-fiyat">77,420</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?w=400&q=80" alt="5">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">W.Only</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Sparkle Bustier Sleeveless Top</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">36%</span><span class="kg-net-fiyat">77,073</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=400&q=80" alt="6">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">W.Only</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Daisy Jaquard Mini Dress</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">36%</span><span class="kg-net-fiyat">109,924</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=400&q=80" alt="7">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Studio V</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Linen Summer Blazer</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">20%</span><span class="kg-net-fiyat">89,000</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&q=80" alt="8">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Monochrome</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Knit Vest Cream</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">15%</span><span class="kg-net-fiyat">45,500</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=400&q=80" alt="9">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Urban Light</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Casual Denim Jacket</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">40%</span><span class="kg-net-fiyat">120,000</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=400&q=80" alt="10">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Classic Co.</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Oversized Trench Coat</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">25%</span><span class="kg-net-fiyat">198,000</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1505022610485-0249ba5b3675?w=400&q=80" alt="11">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Minimalist</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Pleated Midi Skirt</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">30%</span><span class="kg-net-fiyat">64,000</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=400&q=80" alt="12">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Daily Knit</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Soft Wool Cardigan</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">10%</span><span class="kg-net-fiyat">88,200</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400&q=80" alt="13">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Aesthetic</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Floral Print Dress</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">45%</span><span class="kg-net-fiyat">115,000</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&q=80" alt="14">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Street Vibe</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Cargo Pants Khaki</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">18%</span><span class="kg-net-fiyat">73,900</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?w=400&q=80" alt="15">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">W.Only</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Ribbed Long Sleeve Top</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">50%</span><span class="kg-net-fiyat">29,000</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1479064555552-3ef4979f8908?w=400&q=80" alt="16">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Modernist</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Tailored Trousers Black</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">22%</span><span class="kg-net-fiyat">92,000</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=400&q=80" alt="17">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">W.Only</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Basic Cotton T-Shirt</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">5%</span><span class="kg-net-fiyat">19,500</span></div>
+        </div>
+
+        <div class="kg-urun-blogu">
+            <div class="kg-gorsel-kutusu">
+                <img src="https://images.unsplash.com/photo-1564564321837-a57b7070ac4f?w=400&q=80" alt="18">
+            </div>
+            <div class="kg-marka-satiri">
+                <div class="kg-marka-metni">Chic Line</div>
+                <button class="kg-fav-butonu">&#9825;</button> 
+            </div>
+            <div class="kg-baslik-metni">Satin V-Neck Blouse</div>
+            <div class="kg-fiyat-alani"><span class="kg-indirim-yuzdesi">35%</span><span class="kg-net-fiyat">83,000</span></div>
+        </div>
+    </div>
+
+    <button class="kg-yon-butonu kg-sag-ok">&#10095;</button>
+</div>
+
+
+  <!-- ==================================================================
+     BÖLÜM B-2.
+      -->
+
+<div id="slider-bolum-2">
+  <section class="trend-section">
+    <div class="trend-banner">
+      <div class="trend-header">
+        <h2 class="trend-title">YENİ KOLEKSİYON</h2>
+        <div class="trend-brand-info">
+          <p class="brand-name">FARKLI BİR MARKA</p>
+        </div>
+      </div>
+      <div class="banner-image-wrapper">
+        <img src="" alt="Banner Image" onclick="window.location.href='https://hedef-siteye-git.com';" style="cursor: pointer;">
+        
+        <!-- https://hedef-siteye-git.com kısmını değiştir -->
+
+
+        <button class="wishlist-btn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="heart-icon"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="trend-grid-wrapper">
+      <div class="grid-header">
+        <h3 class="grid-title">Yeni Gelenler</h3>
+      </div>
+      <div class="trend-grid">
+        <!-- Ürün Kartı 1 -->
+        <div class="product-card">
+          <div class="product-image-wrapper"><img src="" alt="Product Image" onclick="window.location.href='https://hedef-siteye-git.com';" style="cursor: pointer;"><button class="wishlist-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="heart-icon"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></button></div>
+          
+          <!-- https://hedef-siteye-git.com kısmını değiştir -->
+
+
+          <div class="product-info"><p class="product-brand">Marka 2</p><p class="product-name">Ürün İsmi 1</p></div>
+        </div>
+        <!-- Ürün Kartı 2 -->
+        <div class="product-card">
+          <div class="product-image-wrapper"><img src="" alt="Product Image" onclick="window.location.href='https://hedef-siteye-git.com';" style="cursor: pointer;"><button class="wishlist-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="heart-icon"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></button></div>
+          
+          <!-- https://hedef-siteye-git.com kısmını değiştir -->
+
+          
+          <div class="product-info"><p class="product-brand">Marka 2</p><p class="product-name">Ürün İsmi 2</p></div>
+        </div>
+        <!-- Ürün Kartı 3 -->
+        <div class="product-card">
+          <div class="product-image-wrapper"><img src="" alt="Product Image" onclick="window.location.href='https://hedef-siteye-git.com';" style="cursor: pointer;"><button class="wishlist-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="heart-icon"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></button></div>
+
+          <!-- https://hedef-siteye-git.com kısmını değiştir -->
+
+
+          <div class="product-info"><p class="product-brand">Marka 2</p><p class="product-name">Ürün İsmi 3</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="pagination">
+    <button class="prev-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg></button>
+    <span class="page-count">1 / 6</span>
+    <button class="next-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg></button>
+  </div>
+</div>
+
+</main>
+
+<script src="Js/ek_1.js"></script>
+</body>
+</html>

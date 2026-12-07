@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    background-color: #1e1e1e;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.carousel-section {
+    width: 100%;
+    /* max-width kaldırıldı, böylece ekran ne kadar büyükse kartlar da ona göre büyüyecek */
+    padding: 40px; /* Kenarlardan tam 40px boşluk */
+}
+
+.carousel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 25px;
+}
+
+.carousel-header h2 {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.see-more {
+    color: #888;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.see-more:hover {
+    color: white;
+}
+
+.carousel-wrapper {
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 20px;
+    transition: transform 0.5s ease-in-out;
+}
+
+.card {
+    flex: 0 0 calc(25% - 15px);
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    aspect-ratio: 3 / 4;
+    background-color: #333;
+    cursor: pointer;
+}
+
+/* Videonun kartın içini tam ve düzgün doldurması için */
+.card video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+    pointer-events: none;
+}
+
+.badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(4px);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    z-index: 10;
+}
+
+.play-icon {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 30px;
+    height: 30px;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(4px);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+    z-index: 10;
+}
+
+.card-info {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    z-index: 10;
+}
+
+.card-info h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.card-info p {
+    font-size: 13px;
+    color: #ccc;
+}
+
+.carousel-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.carousel-controls button {
+    background: none;
+    border: none;
+    color: #888;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 10px;
+    transition: color 0.3s;
+}
+
+.carousel-controls button:hover:not(:disabled) {
+    color: white;
+}
+
+.carousel-controls button:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+#pagination {
+    font-size: 15px;
+    font-weight: 600;
+    color: white;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 900px) {
+    .card { flex: 0 0 calc(33.333% - 13.33px); }
+}
+@media (max-width: 600px) {
+    .card { flex: 0 0 calc(50% - 10px); }
+    .carousel-section { padding: 20px; } /* Mobilde kenar boşluğunu biraz kısalttık */
+}
+@media (max-width: 450px) {
+    .card { flex: 0 0 100%; }
+}
